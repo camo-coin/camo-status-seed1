@@ -3,11 +3,11 @@
  "network": "mainnet",
  "seed": "seed1",
  "status": "CAUTION",
- "updated": 1798094412,
- "updated_utc": "2026-12-24T06:40:12Z",
- "until": 1798096212,
+ "updated": 1798094549,
+ "updated_utc": "2026-12-24T06:42:29Z",
+ "until": 1798096349,
  "reasons": [
-  "camo-seed-1: not answering (<urlopen error [Errno 111] Connection refused>)",
+  "camo-seed-1: not answering (timed out)",
   "no node answered"
  ],
  "height": null,
