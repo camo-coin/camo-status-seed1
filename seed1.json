@@ -3,14 +3,14 @@
  "network": "mainnet",
  "seed": "seed1",
  "status": "CAUTION",
- "updated": 1798366898,
- "updated_utc": "2026-12-27T10:21:38Z",
- "until": 1798368698,
+ "updated": 1798367049,
+ "updated_utc": "2026-12-27T10:24:09Z",
+ "until": 1798368849,
  "reasons": [
-  "camo-seed-1: not answering (timed out)",
-  "no node answered"
+  "camo-seed-1: could not read recent headers (timed out)",
+  "camo-seed-1: header query failed (timed out)"
  ],
- "height": null,
+ "height": 16425,
  "supply": null,
  "advice": "wait for extra confirmations (30+) before crediting deposits"
 }
