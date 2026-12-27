@@ -3,9 +3,9 @@
  "network": "mainnet",
  "seed": "seed1",
  "status": "CAUTION",
- "updated": 1798329715,
- "updated_utc": "2026-12-27T00:01:55Z",
- "until": 1798331515,
+ "updated": 1798329852,
+ "updated_utc": "2026-12-27T00:04:12Z",
+ "until": 1798331652,
  "reasons": [
   "camo-seed-1: not answering (timed out)",
   "no node answered"
