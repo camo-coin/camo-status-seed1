@@ -3,14 +3,14 @@
  "network": "mainnet",
  "seed": "seed1",
  "status": "CAUTION",
- "updated": 1798336878,
- "updated_utc": "2026-12-27T02:01:18Z",
+ "updated": 1798338578,
+ "updated_utc": "2026-12-27T02:29:38Z",
  "until": 1798338678,
  "reasons": [
   "camo-seed-1: not answering (timed out)",
   "no node answered"
  ],
- "height": null,
- "supply": null,
+ "height": 16002,
+ "supply": "909,664.330867869753",
  "advice": "wait for extra confirmations (30+) before crediting deposits"
 }
