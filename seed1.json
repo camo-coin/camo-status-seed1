@@ -3,13 +3,14 @@
  "network": "mainnet",
  "seed": "seed1",
  "status": "CAUTION",
- "updated": 1798475495,
- "updated_utc": "2026-12-28T16:31:35Z",
- "until": 1798477295,
+ "updated": 1798476725,
+ "updated_utc": "2026-12-28T16:52:05Z",
+ "until": 1798478525,
  "reasons": [
-  "Seal Ledger: could not check the supply (timed out)"
+  "camo-seed-1: not answering (timed out)",
+  "no node answered"
  ],
- "height": 18238,
+ "height": null,
  "supply": null,
  "advice": "wait for extra confirmations (30+) before crediting deposits"
 }
