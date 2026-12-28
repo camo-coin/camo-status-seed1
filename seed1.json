@@ -2,15 +2,12 @@
  "feed": "camo-seal-watch/1",
  "network": "mainnet",
  "seed": "seed1",
- "status": "CAUTION",
- "updated": 1798423329,
- "updated_utc": "2026-12-28T02:02:09Z",
- "until": 1798425129,
- "reasons": [
-  "camo-seed-1: not answering (timed out)",
-  "no node answered"
- ],
- "height": null,
- "supply": null,
- "advice": "wait for extra confirmations (30+) before crediting deposits"
+ "status": "OK",
+ "updated": 1798425155,
+ "updated_utc": "2026-12-28T02:32:35Z",
+ "until": null,
+ "reasons": [],
+ "height": 17387,
+ "supply": "932,812.708512988592",
+ "advice": "normal"
 }
