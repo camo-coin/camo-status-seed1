@@ -2,12 +2,14 @@
  "feed": "camo-seal-watch/1",
  "network": "mainnet",
  "seed": "seed1",
- "status": "OK",
- "updated": 1798530477,
- "updated_utc": "2026-12-29T07:47:57Z",
- "until": null,
- "reasons": [],
- "height": 18971,
- "supply": "959,249.645058951852",
- "advice": "normal"
+ "status": "CAUTION",
+ "updated": 1798530612,
+ "updated_utc": "2026-12-29T07:50:12Z",
+ "until": 1798532412,
+ "reasons": [
+  "Seal Ledger: could not check the supply (timed out)"
+ ],
+ "height": 18973,
+ "supply": null,
+ "advice": "wait for extra confirmations (30+) before crediting deposits"
 }
