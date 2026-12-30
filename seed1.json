@@ -3,13 +3,14 @@
  "network": "mainnet",
  "seed": "seed1",
  "status": "CAUTION",
- "updated": 1798669727,
- "updated_utc": "2026-12-30T22:28:47Z",
- "until": 1798671527,
+ "updated": 1798669863,
+ "updated_utc": "2026-12-30T22:31:03Z",
+ "until": 1798671663,
  "reasons": [
-  "no new block for 14m48s (tip 21285)"
+  "camo-seed-1: not answering (timed out)",
+  "no node answered"
  ],
- "height": 21286,
- "supply": "997,815.197610651918",
+ "height": null,
+ "supply": null,
  "advice": "wait for extra confirmations (30+) before crediting deposits"
 }
