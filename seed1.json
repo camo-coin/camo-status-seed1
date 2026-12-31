@@ -3,13 +3,13 @@
  "network": "mainnet",
  "seed": "seed1",
  "status": "CAUTION",
- "updated": 1798676117,
- "updated_utc": "2026-12-31T00:15:17Z",
- "until": 1798677917,
+ "updated": 1798676838,
+ "updated_utc": "2026-12-31T00:27:18Z",
+ "until": 1798678638,
  "reasons": [
-  "no new block for 11m36s (tip 21311)"
+  "no new block for 10m09s (tip 21312)"
  ],
- "height": 21312,
- "supply": "998,247.847931302344",
+ "height": 21313,
+ "supply": "998,264.488114012780",
  "advice": "wait for extra confirmations (30+) before crediting deposits"
 }
